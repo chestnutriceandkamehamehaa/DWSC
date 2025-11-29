@@ -295,6 +295,6 @@ For issues or questions:
 - DWSC algorithm implementation by the original research team
 - Example dataset: India 60 airports network
 
----
+----
 
 **Enjoy exploring graph connectivity with DWSC! 🎉**
